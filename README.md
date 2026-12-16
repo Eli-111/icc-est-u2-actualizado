@@ -1,6 +1,6 @@
 # Estructuras de datos lineales
 
-**Proyecto:** `icc-est-u2-lineales`  
+**Proyecto:** `icc-est-u2-actualizado`  
 **Integrante:** Elian Rivera
 
 ## Descripción
