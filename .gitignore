@@ -1,0 +1,24 @@
+# Java compilado y artefactos de construccion
+*.class
+/bin/
+/build/
+/target/
+/dist/
+/.gradle/
+
+# Archivos de IDE
+/.idea/
+*.iml
+.classpath
+.project
+.settings/
+/nbproject/private/
+
+# Registros y archivos temporales
+*.log
+hs_err_pid*.log
+replay_pid*.log
+
+# Sistema operativo
+.DS_Store
+.vscode/
