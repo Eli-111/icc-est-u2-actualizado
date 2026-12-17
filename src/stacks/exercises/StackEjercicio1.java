@@ -15,8 +15,8 @@ public class StackEjercicio1 {
         return stack.isEmpty() ? "Empty stack" : String.valueOf(stack.pop());
     }
 
-    //Comentario de prueba.
-    
+    //Comentario de prueba..
+
     public void run() {
         System.out.println("\n--- Exercise 3.01: Number Registry ---");
 

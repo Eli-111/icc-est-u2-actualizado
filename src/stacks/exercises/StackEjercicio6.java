@@ -10,6 +10,8 @@ import java.util.List;
 // sin alterar la pila original.
 public class StackEjercicio6 {
 
+    //Comentario de prueba.
+
     private Deque<Integer> copyStack(Deque<Integer> original) {
         Deque<Integer> auxiliary = new ArrayDeque<>();
         Deque<Integer> copy = new ArrayDeque<>();

@@ -9,6 +9,7 @@ import java.util.List;
 // Borra todas las apariciones de un valor de la pila manteniendo el orden de los demás elementos,
 // y devuelve cuántos se borraron.
 public class StackEjercicio7 {
+    //Comentario de prueba.
 
     private int removeValue(Deque<Integer> stack, int target) {
         Deque<Integer> auxiliary = new ArrayDeque<>();

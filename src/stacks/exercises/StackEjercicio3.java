@@ -11,6 +11,8 @@ import java.util.List;
 // Si k es mayor que el tamaño, solo saca los que haya. Si k es 0, no toca la pila.
 public class StackEjercicio3 {
 
+    //Comentario de prueba.
+
     private int[] popLastK(Deque<Integer> stack, int k) {
         if (k < 0) {
             throw new IllegalArgumentException("k cannot be negative");

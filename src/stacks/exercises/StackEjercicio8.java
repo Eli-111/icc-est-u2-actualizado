@@ -7,6 +7,8 @@ import java.util.Deque;
 // o el índice donde aparece el primer error (o el largo del texto si faltan cierres al final).
 public class StackEjercicio8 {
 
+    //Comentario de prueba.
+
     private int diagnoseDelimiters(String text) {
         if (text == null) {
             throw new IllegalArgumentException("Text cannot be null");

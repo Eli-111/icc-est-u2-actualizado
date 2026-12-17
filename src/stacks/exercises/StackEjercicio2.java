@@ -6,6 +6,8 @@ import java.util.Deque;
 // Da vuelta a las letras de un texto usando una pila.
 public class StackEjercicio2 {
 
+    //Comentario de prueba.
+
     private String reverse(String text) {
         if (text == null) {
             throw new IllegalArgumentException("Text cannot be null");
