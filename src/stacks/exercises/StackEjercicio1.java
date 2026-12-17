@@ -3,7 +3,8 @@ package stacks.exercises;
 import java.util.ArrayDeque;
 import java.util.Deque;
 
-// Guarda números en una pila y prueba meter, ver arriba, sacar y contar, cuidando cuando está vacía.
+// Guarda números en una pila y prueba meter, ver arriba, sacar y contar,
+// cuidando cuando está vacía.
 public class StackEjercicio1 {
 
     private String peekTop(Deque<Integer> stack) {
@@ -14,6 +15,8 @@ public class StackEjercicio1 {
         return stack.isEmpty() ? "Empty stack" : String.valueOf(stack.pop());
     }
 
+    //Comentario de prueba.
+    
     public void run() {
         System.out.println("\n--- Exercise 3.01: Number Registry ---");
 
