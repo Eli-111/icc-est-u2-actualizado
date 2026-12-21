@@ -5,6 +5,8 @@ import java.util.Deque;
 
 public class StackDemo3 {
 
+    //Class StackDemo3
+
     private static int evaluate(String expression) {
         if (expression == null || expression.isBlank()) {
             throw new IllegalArgumentException("Empty expression");

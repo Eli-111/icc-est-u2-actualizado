@@ -5,6 +5,8 @@ import java.util.Deque;
 
 public class StackDemo1 {
 
+    //Class StackDemo1
+
     private static void verify(boolean isCorrect) {
         if (!isCorrect) {
             throw new AssertionError("Verification failed");

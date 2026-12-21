@@ -5,6 +5,8 @@ import java.util.Deque;
 
 public class StackDemo2 {
 
+    //Class StackDemo2
+
     private static String reverseWords(String text) {
         String cleaned = text.strip();
         if (cleaned.isEmpty()) {
